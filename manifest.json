@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "hardcore texture",
+        "name": "hardcore texture",
+        "uuid": "c257a91c-f760-4efd-9f4e-2059e4da11de",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "description": "hardcore texture",
+            "type": "resources",
+            "uuid": "204aa5ee-8fd7-40d8-8111-570f7fec1292",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}
